@@ -1,0 +1,51 @@
+/* Design tokens taken from the UI mockups (docs/architecture.md §12.3). */
+:root {
+  --color-primary: #0055a2; /* SJSU blue */
+  --color-primary-hover: #00467f;
+  --color-primary-soft: #e8f0f9;
+  --color-accent: #e5a823; /* SJSU gold */
+  --color-accent-hover: #cf9418;
+  --color-accent-soft: #fdf3d7;
+  --color-ink: #1c2a3a;
+  --color-muted: #6b7685;
+  --color-border: #e1e6ed;
+  --color-surface: #f5f7fa;
+  --color-card: #ffffff;
+  --color-danger: #c62828;
+
+  --radius-input: 12px;
+  --radius-card: 16px;
+  --radius-pill: 9999px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+
+  /* Activity type illustrations (open question Q6: a built-in illustration per type) */
+  --type-study-bg: #e8f0f9;
+  --type-study-fg: #0055a2;
+  --type-sports-bg: #e5f4ea;
+  --type-sports-fg: #1e6b3a;
+  --type-food-bg: #fdeee3;
+  --type-food-fg: #a34a12;
+  --type-social-bg: #f1eafb;
+  --type-social-fg: #5e3696;
+  --type-gaming-bg: #fdf3d7;
+  --type-gaming-fg: #7a5600;
+
+  --font-sans: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --shadow-card: 0 1px 2px rgb(28 42 58 / 6%), 0 4px 16px rgb(28 42 58 / 6%);
+
+  /* Layout. Mobile-first: base styles are for phones; wider screens are added with media queries.
+     Breakpoints (media queries cannot read custom properties, so they are written out):
+       768px  — tablet: left navigation rail instead of the bottom tab bar
+       1024px — desktop: full left sidebar; split-screen sign-in pages */
+  --header-height: 64px;
+  --nav-height: 68px;
+  --sidebar-rail-width: 104px;
+  --sidebar-width: 264px;
+  --content-max-width: 1040px;
+}
